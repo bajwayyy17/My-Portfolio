@@ -9,7 +9,7 @@ const Hero = () => {
   const [loopNum, setLoopNum] = useState(0);
   const [typingSpeed, setTypingSpeed] = useState(150);
 
-  const roles = ['Web App Developer', 'React Js Expert', 'Front End Developer', 'AI Athusiast', 'Unit Testing', 'Problem Solver'];
+  const roles = ['Web App Developer', 'MERN STACK', 'Full Stack Web Developer', 'AI Athusiast', 'FastApi', 'Problem Solver'];
 
   useEffect(() => {
     const handleTyping = () => {
@@ -79,7 +79,7 @@ const Hero = () => {
           </div>
           
           <p className="text-lg md:text-xl text-gray-300 mb-8 max-w-4xl mx-auto leading-relaxed backdrop-blur-sm bg-white/5 p-6 rounded-2xl border border-white/10">
-            🚀 Frontend web developer with 2 years of experience building responsive and high-performance web applications. Skilled in React.js and Next.js, with strong expertise in designing modern, scalable UIs using Material UI, Bootstrap, and Tailwind CSS. Proficient in integrating RESTful APIs and managing frontend-backend communication to deliver seamless user experiences.
+            🚀 Full-Stack Developer with 2 years of experience building responsive, high-performance web applications using the MERN stack (MongoDB, Express.js, React.js, Node.js). Skilled in designing modern, scalable UIs with Material UI, Bootstrap, and Tailwind CSS, and proficient in integrating RESTful APIs and managing frontend-backend communication. Experienced in building end-to-end solutions, including database modeling, server-side logic, and client-side interfaces, to deliver seamless user experiences.
             <br />
             <span className="text-cyan-400 font-semibold">✨ Focused on writing clean code and delivering user-centric solutions ✨</span>
           </p>
@@ -96,7 +96,7 @@ const Hero = () => {
               <div className="absolute inset-0 bg-gradient-to-r from-purple-600 to-pink-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </button>
             <button 
-              onClick={() => window.open('/Musa_Bajwa (3).pdf', '_blank')}
+              onClick={() => window.open('/Musa-CV.pdf', '_blank')}
               className="group px-8 py-4 border-2 border-cyan-400 text-cyan-400 rounded-xl font-semibold hover:bg-cyan-400 hover:text-slate-900 transition-all duration-300 backdrop-blur-sm bg-white/5 flex items-center justify-center gap-2"
             >
               <Download size={20} />

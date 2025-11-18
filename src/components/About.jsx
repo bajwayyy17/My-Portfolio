@@ -25,8 +25,7 @@ const About = () => {
             </div>
             
             <p className="text-gray-300 leading-relaxed">
-              Frontend Web Developer (React & Next.js) with 2 Years of Experience
-Frontend web developer with 2 years of experience building responsive and high-performance web applications. Skilled in React.js and Next.js, with strong expertise in designing modern, scalable UIs using Material UI, Bootstrap, and Tailwind CSS. Proficient in integrating RESTful APIs and managing frontend-backend communication to deliver seamless user experiences.
+              Full-stack developer with 2 years of experience building responsive and high-performance web applications using the MERN stack (MongoDB, Express.js, React.js, Node.js). Skilled in designing modern, scalable UIs using Material UI, Bootstrap, and Tailwind CSS. Proficient in integrating RESTful APIs, managing frontend-backend communication, and implementing end-to-end solutions to deliver seamless user experiences.
             </p>
             
             <p className="text-gray-300 leading-relaxed">

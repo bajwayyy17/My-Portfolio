@@ -3,13 +3,24 @@ import React from 'react';
 
 const Experience = () => {
   const experiences = [
+     {
+    title: "Full Stack Web Developer",
+    company: "Earth Scan SYstems",
+    location: "Onsite",
+    period: "Oct 2025 – Present",
+    description: [
+      "Focused on developing high-performance, web applications using MERN Stack",
+      "Collaborated with teams to deliver scalable, user-friendly web experiences",
+      "Continually learned and applied best practices in real-world web application development"
+    ]
+  },
   {
-    title: "Front End Developer",
+    title: "MERN Stack Developer",
     company: "Outscalers",
     location: "Onsite",
     period: "Oct 2024 – Present",
     description: [
-      "Focused on developing high-performance, web applications using React X Next.js",
+      "Focused on developing high-performance, web applications using MERN Stack",
       "Collaborated with teams to deliver scalable, user-friendly web experiences",
       "Continually learned and applied best practices in real-world web application development"
     ]

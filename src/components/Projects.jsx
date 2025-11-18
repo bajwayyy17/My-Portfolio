@@ -3,89 +3,72 @@ import React from 'react';
 import { Github, Code } from 'lucide-react';
 
 const Projects = () => {
- const projects = [
+const projects = [
   {
-    title: "Voice SMS Voice To Text",
-    description: "Android app that captures your voice, converts it to text, and sends it as SMS.",
-    technologies: ["React Native", "Voice Recognition", "SMS API"],
-    category: "Mobile App",
-    links: {
-      live: "https://play.google.com/store/apps/details?id=com.createmessagebyvoice.voicenotes.aivoice"
-    }
-  },
-  {
-    title: "Restaurant Menu",
-    description: "Web app showcasing a dynamic restaurant menu with item filtering and responsive design.",
-    technologies: ["React.js", "HTML", "CSS", "JavaScript"],
-    category: "Web Application",
-    links: {
-      live: "https://restaurant-menu-navy-six.vercel.app/"
-    }
-  },
-  {
-    title: "Product Pedia",
-    description: "Online encyclopedia of products with search and categorization features.",
-    technologies: ["React Native", "Node js", "Express", "Mongo", "QrCode"],
-    category: "Mobile App",
-    links: {
-      live: "https://github.com/Talha5t5/ProductPedia"
-    }
-  },
-  {
-    title: "Campus Community",
-    description: "Community platform for students to post, share, and collaborate on campus events.",
-    technologies: ["React Native", "Node js", "Express", "Mongo",],
-    category: "Mobile App",
-    links: {
-      live: "https://github.com/Talha5t5/Campus-Community"
-    }
-  },
-  {
-    title: "Vantage Cad Services",
-    description: "Company website for Vantage CAD Services with portfolio and contact forms.",
-    technologies: ["Wordpress","HTML", "CSS", "JavaScript"],
+    title: "Talent As A Service",
+    description: "A full-featured platform for managing and connecting talent with businesses, including job postings, candidate profiles, and communication tools.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js"],
     category: "Website",
     links: {
-      live: "https://vantagecadservices.com/"
+      live: "https://github.com/yourusername/talent-as-a-service"
     }
   },
   {
-    title: "Headgear Hub",
-    description: "E-commerce storefront for custom headgear with product galleries and checkout flow.",
-    technologies: ["React.js", "HTML", "CSS", "JavaScript"],
-    category: "Web Application",
-    links: {
-      live: "https://headgear-hub.vercel.app/"
-    }
-  },
-  {
-    title: "Qari Sahab",
-    description: "Mobile app for Quran recitation and playback, with bookmarking and audio controls.",
-    technologies: ["React Native", "Audio APIs"],
-    category: "Mobile App",
-    links: {
-      live: "https://github.com/Talha5t5/QariSahabApp"
-    }
-  },
-  {
-    title: "Land Area Calculator by GPS",
-    description: "GPS-based land measurement tool that calculates area from mapped coordinates.",
-    technologies: ["React Native", "Geolocation API"],
-    category: "Mobile App",
-    links: {
-      live: "https://github.com/Talha5t5/Land-Area-Calculator-by-GPS"
-    }
-  },
-  {
-    title: "Vyntril",
-    description: "A CMS-powered site/project (details on request).",
-    technologies: ["WordPress"],
+    title: "FarmDigit Management",
+    description: "Web application for farmers to manage crops, track farm activities, and optimize productivity with real-time analytics.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js"],
     category: "Website",
     links: {
-      live: "https://vyntril.com/"
+      live: "https://github.com/yourusername/farmdigit-management"
+    }
+  },
+  {
+    title: "Crop ERP",
+    description: "Enterprise resource planning system for agriculture businesses to manage inventory, orders, suppliers, and production cycles.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js"],
+    category: "Website",
+    links: {
+      live: "https://github.com/yourusername/crop-erp"
+    }
+  },
+  {
+    title: "E-Commerce",
+    description: "Full-stack e-commerce platform with product catalog, shopping cart, checkout process, and user authentication.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js"],
+    category: "Website",
+    links: {
+      live: "https://github.com/yourusername/e-commerce"
+    }
+  },
+  {
+    title: "Queue Me Landing",
+    description: "Landing page for Queue Me, a service to manage virtual queues and appointments with responsive design and call-to-action features.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js"],
+    category: "Website",
+    links: {
+      live: "https://github.com/yourusername/queue-me-landing"
+    }
+  },
+  {
+    title: "Price Oye",
+    description: "Web application for comparing prices of products across multiple stores, helping users find the best deals in real time.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js"],
+    category: "Website",
+    links: {
+      live: "https://github.com/yourusername/price-oye"
+    }
+  },
+  {
+    title: "Project Manager",
+    description: "Full-featured project management platform for teams to create tasks, assign responsibilities, track progress, and collaborate efficiently.",
+    technologies: ["MongoDB", "Express.js", "React.js", "Node.js"],
+    category: "Website",
+    links: {
+      live: "https://github.com/yourusername/project-manager"
     }
   }
 ];
+
 
 
   const categories = [...new Set(projects.map(project => project.category))];

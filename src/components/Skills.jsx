@@ -36,10 +36,10 @@ const Skills = () => {
       icon: Smartphone,
       color: "from-green-400 to-teal-500",
       skills: [
-        { name: "React", level: 90, color: "bg-gradient-to-r from-green-400 to-emerald-500" },
-        { name: "API Integration", level: 85, color: "bg-gradient-to-r from-blue-500 to-indigo-500" },
+        { name: "Node Js", level: 90, color: "bg-gradient-to-r from-green-400 to-emerald-500" },
+        { name: "Express Js", level: 85, color: "bg-gradient-to-r from-blue-500 to-indigo-500" },
         { name: "RESTful APIs",  level: 85, color: "bg-gradient-to-r from-purple-400 to-pink-500" },
-        { name: "MySQl",   level: 78, color: "bg-gradient-to-r from-yellow-400 to-orange-500" },
+        { name: "Mongo DB",   level: 86, color: "bg-gradient-to-r from-yellow-400 to-orange-500" },
         { name: "Postman",    level: 88, color: "bg-gradient-to-r from-orange-400 to-red-500" },
         { name: "Thunder Client",   level: 85, color: "bg-gradient-to-r from-red-500 to-pink-500" }
       ]
@@ -49,9 +49,9 @@ const Skills = () => {
       icon: Database,
       color: "from-purple-500 to-pink-500",
       skills: [
-        { name: "Unit Testing",    level: 80, color: "bg-gradient-to-r from-green-400 to-emerald-500" },
+        { name: "LangChain",    level: 80, color: "bg-gradient-to-r from-green-400 to-emerald-500" },
         { name: "Mock AI Models", level: 75, color: "bg-gradient-to-r from-gray-400 to-slate-500" },
-        { name: "Data Drift and Monitoring",    level: 85, color: "bg-gradient-to-r from-green-500 to-teal-500" },
+        { name: "FastApi",    level: 85, color: "bg-gradient-to-r from-green-500 to-teal-500" },
         { name: "Deterministic Test",      level: 78, color: "bg-gradient-to-r from-orange-500 to-amber-500" },
         { name: "React + Jest",    level: 92, color: "bg-gradient-to-r from-blue-400 to-blue-600" },
         { name: "Reaact Testing Library",      level: 75, color: "bg-gradient-to-r from-purple-400 to-pink-400" }
@@ -75,7 +75,7 @@ const Skills = () => {
     {
       icon: Zap,
       title: "AI Automation",
-      description: "React + Jest",
+      description: "LLM, FastApi",
       color: "from-purple-400 to-pink-500"
     }
   ];
